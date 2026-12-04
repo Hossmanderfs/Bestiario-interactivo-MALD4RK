@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#8fb8ff;--tono-claro:#8fb8ff">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">América</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-llorona.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura" role="img" aria-label="Una silueta en la oscuridad" data-alt="Una mujer de blanco y con el cabello sobre el rostro">
+    <svg viewBox="0 0 300 620">
+      <defs>
+        <linearGradient id="vestido" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e4dc"/><stop offset=".6" stop-color="#a9a3a3"/><stop offset="1" stop-color="#6d5a60" stop-opacity="0"/></linearGradient>
+        <linearGradient id="velo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      </defs>
+      <path d="M150 22C96 22 84 78 80 140C74 260 40 400 22 560H278C260 400 226 260 220 140C216 78 204 22 150 22Z" fill="url(#velo)"/>
+      <path d="M128 150C104 156 94 176 92 214C90 262 98 290 92 340C82 430 56 520 40 606Q96 590 150 606T260 606C244 520 218 430 208 340C202 290 210 262 208 214C206 176 196 156 172 150Z" fill="url(#vestido)"/>
+      <path d="M128 320C122 410 104 500 92 586M150 330V590M172 320C178 410 196 500 208 586" fill="none" stroke="#5e5256" stroke-opacity=".55" stroke-width="2"/>
+      <path d="M96 186C84 240 92 284 138 306L146 292C116 272 112 238 118 196ZM204 186C216 240 208 284 162 306L154 292C184 272 188 238 182 196Z" fill="#cfc8c2"/>
+      <path d="M136 288Q150 278 164 288L160 318Q150 326 140 318Z" fill="#d9cdc4"/>
+      <path d="M138 120H162V158Q150 168 138 158Z" fill="#b9aba4"/>
+      <ellipse cx="150" cy="94" rx="30" ry="40" fill="#cbbdb5"/>
+      <g class="rostro">
+        <ellipse cx="138" cy="90" rx="7" ry="9" fill="#120a0c"/><ellipse cx="162" cy="90" rx="7" ry="9" fill="#120a0c"/>
+        <path d="M137 98Q134 116 138 130M163 98Q166 116 162 130" stroke="#3a1219" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="150" cy="119" rx="5" ry="8" fill="#1c0c10"/>
+      </g>
+      <path d="M150 42C110 42 108 84 110 120C112 100 124 70 150 62C176 70 188 100 190 120C192 84 190 42 150 42Z" fill="#100b0d"/>
+      <path class="mechon izq" d="M152 46C112 48 108 100 108 150C108 200 100 236 108 272C122 250 130 210 138 176C146 140 151 100 152 46Z" fill="#140d10"/>
+      <path class="mechon der" d="M148 46C188 48 192 100 192 150C192 200 200 236 192 272C178 250 170 210 162 176C154 140 149 100 148 46Z" fill="#140d10"/>
+    </svg>
+  </div>
+  <canvas class="atmosfera" data-humo="143,184,255" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:13%;--y:3%;--xm:70%;--ym:10%;--espejo:1" data-id="llorona" aria-label="Examinar un pergamino"><img src="assets/img/obj-pergamino.webp" alt="" style="--giro:-62deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="llorona" data-nombre="La Llorona">???</h1>
+  <p class="entrada-ficha">Una mujer de blanco recorre la orilla de noche. Busca a los hijos que ella misma ahogó.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Un pergamino que habla del presagio de 1509: una mujer llora de noche por sus hijos. Ella acaba de mostrar el rostro.">Hay un pergamino húmedo en la orilla. Alúmbralo y examínalo.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>México. El Códice Florentino recoge el presagio de una mujer que lloraba por sus hijos en Tenochtitlan, hacia 1509, y lo vincula con la diosa Cihuacóatl.</p>
+
+  <h2>Historia</h2>
+  <p>En una de las versiones, un conquistador la abandona por una mujer más rica. Ella ahoga a los hijos de ambos y queda condenada a buscarlos.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Su llanto se oye de noche junto a los ríos.</li>
+    <li>Los relatos antiguos la tratan como un mal presagio.</li>
+    <li>Puede llevarse a los niños que se acercan al agua a oscuras.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>Las fuentes consultadas no describen cómo vencerla. A los niños se les aconseja alejarse del agua al anochecer.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Winick, S. (2021). <a href="https://blogs.loc.gov/folklife/2021/10/la-llorona-roots-branches-and-the-missing-link-from-spain/">La Llorona: Roots, Branches, and the Missing Link from Spain</a>. Library of Congress.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-america.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-07.html" data-sala="bell" data-nombre="La Bruja de Bell" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+/* MALD4RK — cámaras con criatura. Cada cámara define --tono y --tono-claro en <body>. */
+.camara-escena{position:fixed;inset:0;overflow:hidden;
+  background:radial-gradient(ellipse at 28% 22%, color-mix(in srgb,var(--tono) 55%,#0d1416) 0, #10090b 52%, #050304 100%);}
+.camara-escena .paisaje{position:absolute;inset:0;width:100%;height:100%;}
+.criatura{position:absolute;left:29%;bottom:7%;height:80%;transform:translateX(-50%);}
+.criatura svg{height:100%;width:auto;display:block;overflow:visible;animation:mecer 9s ease-in-out infinite;transform-origin:50% 100%;}
+@keyframes mecer{0%,100%{transform:rotate(-.6deg);}50%{transform:rotate(.6deg);}}
+.criatura .rostro{opacity:0;transition:opacity 1.8s cubic-bezier(.16,1,.3,1);}
+.criatura .mechon{transition:transform 1.8s cubic-bezier(.16,1,.3,1);}
+.descubierta .criatura .rostro{opacity:1;}
+.criatura .antes{transition:opacity 1.8s cubic-bezier(.16,1,.3,1);}
+.descubierta .criatura .antes{opacity:0;}
+.descubierta .criatura .mechon.izq{transform:translateX(-20px);}
+.descubierta .criatura .mechon.der{transform:translateX(20px);}
+
+button.hallazgo{position:absolute;left:46%;bottom:6%;width:clamp(84px,10vw,130px);padding:0;border:0;background:none;}
+button.hallazgo:hover{background:none;box-shadow:none;}
+button.hallazgo svg{display:block;width:100%;overflow:visible;}
+
+/* la ficha va por encima de la linterna: siempre se puede leer */
+.ficha{position:fixed;z-index:55;top:56px;right:0;bottom:0;width:min(42%,600px);
+  overflow-y:auto;padding:20px clamp(20px,4vw,56px) 40px 20px;
+  scrollbar-width:thin;scrollbar-color:var(--tono-claro) transparent;}
+.ficha h1{font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.05;text-wrap:balance;}
+.ficha h2{font-size:1.05rem;color:var(--tono-claro);margin:1.7em 0 .35em;}
+.ficha p,.ficha li{font-size:1.12rem;line-height:1.5;margin:0;max-width:65ch;text-wrap:pretty;}
+.ficha .entrada-ficha{font-style:italic;color:var(--parchment-dim);font-size:1.22rem;margin-top:.6em;}
+.ficha ul{margin:0;padding-left:1.1em;}
+.ficha li::marker{color:var(--tono-claro);}
+.ficha .fuentes li{font-size:1rem;color:var(--parchment-dim);}
+.ficha a:not(.btn){color:var(--parchment);text-underline-offset:3px;}
+.ficha .room-actions{justify-content:flex-start;}
+.ficha ::selection{background:var(--tono);color:var(--parchment);}
+
+@media (max-width:800px) and (orientation:portrait){
+  .camara-escena{bottom:auto;height:46vh;}
+  .criatura{left:38%;height:76%;bottom:5%;}
+  button.hallazgo{left:66%;bottom:5%;}
+  .ficha{top:46vh;left:0;width:auto;padding:24px 20px 40px;background:var(--ink);}
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — La carta</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body>
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">La carta</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<main class="scene" id="escena-carta">
+  <div class="mesa"></div>
+  <canvas class="atmosfera" data-humo="104,118,224" aria-hidden="true"></canvas>
+  <div class="sobre" aria-hidden="true">
+    <svg viewBox="0 0 520 340"><rect x="10" y="10" width="500" height="320" rx="6" fill="#a98f62"/></svg>
+    <div class="papel"></div>
+    <svg class="bolsillo" viewBox="0 0 520 340"><defs><linearGradient id="pl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EFE3C8"/><stop offset="1" stop-color="#C9B48C"/></linearGradient></defs><path d="M10 16L260 186L510 16V324Q510 330 504 330H16Q10 330 10 324Z" fill="url(#pl)"/><path d="M10 330l190-150M510 330L320 180" stroke="#A88F62" stroke-width="2" fill="none"/><path d="M40 60c30 10 50 4 70 14M420 300c20-8 40-4 60-12" stroke="#A88F62" fill="none" opacity=".5"/></svg>
+    <svg class="solapa" viewBox="0 0 520 340"><path d="M10 16l250 170 250-170Z" fill="#D8C59E" stroke="#9C8458" stroke-width="2"/></svg>
+    <img class="sello" src="assets/sello-calavera.svg" alt="">
+  </div>
+  <article class="carta" id="carta" tabindex="-1">
+    <h2>A quien se atreva a leerme</h2>
+    <p>En el castillo Maldark hay diez habitaciones, y en cada una espera algo que los pueblos del mundo han temido, contado o venerado.</p>
+    <p>Cruza el vestíbulo, elige un continente y entra con la linterna encendida. En cada sala hay una evidencia. Guárdalas en tu mochila.</p>
+    <p>No todos los que esperan dentro son monstruos. Eso lo decidirás tú.</p>
+    <p class="firma">M.</p>
+  </article>
+  <div class="pie-carta">
+    <h1 class="titulo-gotico">MALD4RK</h1>
+    <div class="controls-row">
+      <a class="btn placa secundaria" id="irCastillo" href="castillo.html">Ir directo al castillo</a>
+      <button class="placa" id="btnAbrir">Romper el sello</button>
+    </div>
+  </div>
+</main>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script>
+  var escena = document.getElementById('escena-carta');
+  document.getElementById('btnAbrir').addEventListener('click', function(){
+    escena.classList.add('abierta');
+    this.hidden = true;
+    var ir = document.getElementById('irCastillo');
+    ir.textContent = 'Acudir al castillo';
+    ir.classList.remove('secundaria');
+    document.getElementById('carta').focus({preventScroll:true});
+  });
+</script>
+</body>
+</html>

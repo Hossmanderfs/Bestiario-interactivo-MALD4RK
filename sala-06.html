@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#46c8f5;--tono-claro:#46c8f5">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">Oceanía</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-moo.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Un gran lagarto enroscado">
+    <svg viewBox="0 0 460 620"><path d="M150 420L112 520L80 530M150 420L112 520L120 548M300 470L316 560L288 580M300 470L316 560L344 578M240 250L320 280L340 258M240 250L320 280L344 296M120 320L50 300L34 322M120 320L50 300L34 284" fill="none" stroke="var(--tono-claro)" stroke-width="20" stroke-linecap="round"/><path d="M150 420L112 520L80 530M150 420L112 520L120 548M300 470L316 560L288 580M300 470L316 560L344 578M240 250L320 280L340 258M240 250L320 280L344 296M120 320L50 300L34 322M120 320L50 300L34 284" fill="none" stroke="#08060b" stroke-width="15" stroke-linecap="round"/><path d="M420 596C470 520 400 470 320 476C200 486 80 470 96 350C110 250 240 280 268 190C280 140 250 108 206 110" fill="none" stroke="var(--tono-claro)" stroke-width="74" stroke-linecap="round"/><path d="M420 596C470 520 400 470 320 476C200 486 80 470 96 350C110 250 240 280 268 190C280 140 250 108 206 110" fill="none" stroke="#08060b" stroke-width="69" stroke-linecap="round"/>
+ <path d="M420 596C470 520 400 470 320 476C200 486 80 470 96 350C110 250 240 280 268 190C280 140 250 108 206 110" fill="none" stroke="var(--tono-claro)" stroke-opacity=".45" stroke-width="5" stroke-dasharray="3 17" stroke-linecap="round"/><path class="sil" d="M226 72Q160 56 84 96L60 120Q84 142 130 146Q200 152 236 142Q258 106 226 72Z"/><path class="det" d="M66 122Q140 132 200 122M84 104L90 110"/>
+ <g class="rostro"><ellipse class="ojo" cx="170" cy="92" rx="12" ry="9"/><path d="M170 83V101" stroke="#08060b" stroke-width="4"/><path d="M62 124L14 138L-8 126M14 138L-4 152" stroke="var(--tono-claro)" stroke-width="4" fill="none" stroke-linecap="round"/></g></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="70,200,245" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:38%;--y:3%;--xm:8%;--ym:4%;--espejo:-1" data-id="moo" aria-label="Examinar una escultura"><img src="assets/img/obj-escultura.webp" alt="" style="--giro:-6deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="moo" data-nombre="Mo’o">???</h1>
+  <p class="entrada-ficha">Un lagarto inmenso y sagrado que guarda el agua dulce de las islas.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Una escultura con forma de lagarto. Está mojada, aunque aquí no ha llovido. El estanque ha abierto un ojo.">Hay una escultura entre las hojas. Alúmbrala y examínala.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>Hawái. Los mo’o son deidades y espíritus reptiles vinculados a estanques, ríos y manantiales.</p>
+
+  <h2>Historia</h2>
+  <p>Muchos protegen estanques de peces y a determinadas familias. En el ciclo de Pele, su hermana Hi’iaka se enfrenta a mo’o hostiles durante su viaje.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Cambian de forma, a menudo a la de una mujer.</li>
+    <li>Influyen en el agua y en el clima.</li>
+    <li>Protegen a quienes los honran.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>No son simples monstruos: se les trata con respeto y ofrendas.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Brown, M. A. (2022). Ka Po‘e Mo‘o Akua: Hawaiian Reptilian Water Deities.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-oceania.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-09.html" data-sala="telesa" data-nombre="Telesā" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

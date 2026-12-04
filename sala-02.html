@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#ffbe4a;--tono-claro:#ffbe4a">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">África</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-popobawa.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Una criatura alada con forma de murciélago">
+    <svg viewBox="0 0 460 620"><path class="sil" d="M230 200C180 120 90 90 -10 110C30 150 34 190 26 250C66 230 96 244 110 284C136 260 164 270 186 306L198 420L182 606L210 590L230 470L250 590L278 606L262 420L274 306C296 270 324 260 350 284C364 244 394 230 434 250C426 190 430 150 470 110C370 90 280 120 230 200Z"/><path class="det" d="M200 210Q110 150 10 122M196 230Q100 190 34 238M198 250Q140 230 112 272M260 210Q350 150 450 122M264 230Q360 190 426 238M262 250Q320 230 348 272M212 320Q230 332 248 320M210 350Q230 364 250 350"/>
+ <path class="sil" d="M200 150L188 84L220 116Q230 112 240 116L272 84L260 150Q262 200 230 208Q198 200 200 150Z"/><path class="det" d="M214 186L220 194L226 186L232 194L238 186L246 194"/><g class="rostro"><circle class="ojo" cx="230" cy="152" r="17"/><circle cx="230" cy="152" r="7" fill="#08060b"/></g></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="255,190,74" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:44%;--y:4%;--xm:64%;--ym:4%;--espejo:-1" data-id="popobawa" aria-label="Examinar una cinta"><img src="assets/img/obj-cinta.webp" alt="" style="--giro:9deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="popobawa" data-nombre="Popobawa">???</h1>
+  <p class="entrada-ficha">Su nombre significa “ala de murciélago”. Durante semanas, un archipiélago entero durmió fuera de casa.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Una cinta con voces asustadas, fechada en 1995. Al final se oye un aleteo. No viene de la grabación.">Hay una cinta de casete en el suelo. Alúmbrala y examínala.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>Zanzíbar y Pemba, Tanzania. Se habla de él desde los años sesenta.</p>
+
+  <h2>Historia</h2>
+  <p>En 1995 se extendió el pánico: muchas personas denunciaron ataques nocturnos en sus casas. Familias enteras pasaron las noches juntas, al aire libre.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Ataca de noche, dentro de las casas.</li>
+    <li>Puede cambiar de forma.</li>
+    <li>Se anuncia con un olor penetrante.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>Se dice que conviene dormir en grupo fuera de casa y contar a los demás lo ocurrido.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Walsh, M. (2009). The Politicisation of Popobawa: Changing Explanations of a Collective Panic in Zanzibar.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-africa.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-08.html" data-sala="mamiwata" data-nombre="Mami Wata" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

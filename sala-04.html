@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#a6f25a;--tono-claro:#a6f25a">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">Europa</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-frankenstein.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Un hombre enorme de cabello largo, con costuras">
+    <svg viewBox="0 0 300 620"><path class="sil" d="M150 44C100 44 98 100 98 150Q98 180 88 196L122 206H178L212 196Q202 180 202 150C202 100 200 44 150 44Z"/><path class="sil" d="M122 184L52 208L30 410L34 450L62 456L74 420L78 300L88 420L74 606H140L150 452L160 606H226L212 420L222 300L226 420L238 456L266 450L270 410L248 208L178 184Z"/><path class="sil" d="M122 80Q150 66 178 80V150Q170 182 150 184Q130 182 122 150Z"/>
+ <path class="det" d="M112 206L150 280L188 206M150 280V420M78 300L70 250M222 300L230 250M34 416H72M228 416H266M96 440H136M164 440H206"/><path d="M128 88L166 96M134 82V94M146 85V97M158 88V100M124 176H176M134 170V182M150 170V182M166 170V182M34 400L70 406M44 396V410M58 398V412" stroke="var(--tono-claro)" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+ <g class="rostro"><ellipse class="ojo" cx="138" cy="120" rx="7" ry="5"/><ellipse class="ojo" cx="162" cy="120" rx="7" ry="5"/><path d="M138 152Q150 146 162 152" stroke="var(--tono-claro)" stroke-width="3" fill="none"/><path d="M-40 10L30 90L8 100L70 190M340 0L276 92L300 100L236 190" stroke="#fff" stroke-width="4" fill="none" stroke-linejoin="round"/></g></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="166,242,90" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:41%;--y:15%;--xm:6%;--ym:12%;--espejo:-1" data-id="frankenstein" aria-label="Examinar un libro"><img src="assets/img/obj-libro.webp" alt="" style="--giro:-8deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="frankenstein" data-nombre="El monstruo de Frankenstein">???</h1>
+  <p class="entrada-ficha">No tiene nombre. Solo quería que alguien no huyera al verlo.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Un libro con anotaciones sobre la vida y los relámpagos. La última frase pregunta: “¿Por qué me dejaste solo?”.">Hay un libro abierto en el laboratorio. Alúmbralo y examínalo.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>Novela de la inglesa Mary Shelley, publicada en 1818. La idea nació en 1816, cerca de Ginebra.</p>
+
+  <h2>Historia</h2>
+  <p>Víctor Frankenstein da vida a un cuerpo y lo abandona, horrorizado. La criatura aprende a hablar y a leer, pero el rechazo la empuja a la venganza.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Fuerza y velocidad superiores a las humanas.</li>
+    <li>Soporta el frío extremo.</li>
+    <li>Aprende sola a hablar y a leer.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>La soledad. Su miedo al fuego viene sobre todo del cine de 1931.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Shelley, M. (1818). Frankenstein; or, The Modern Prometheus.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-europa.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-05.html" data-sala="medusa" data-nombre="Medusa" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

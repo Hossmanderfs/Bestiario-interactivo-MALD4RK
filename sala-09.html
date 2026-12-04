@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#ff6fb0;--tono-claro:#ff6fb0">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">Oceanía</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-telesa.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Una mujer de cabello largo con flores">
+    <svg viewBox="0 0 300 620"><defs><radialGradient id="fuegoT"><stop offset=".2" stop-color="var(--tono-claro)" stop-opacity=".75"/><stop offset="1" stop-color="var(--tono-claro)" stop-opacity="0"/></radialGradient></defs><g class="rostro"><path d="M150 4C60 90 10 220 10 360C10 470 50 560 70 606H230C250 560 290 470 290 360C290 220 240 90 150 4Z" fill="url(#fuegoT)"/></g><path class="sil" d="M150 66C92 66 102 150 78 230C60 296 24 340 46 420C100 392 112 310 122 240H178C188 310 200 392 254 420C276 340 240 296 222 230C198 150 208 66 150 66Z"/>
+ <path d="M118 206Q60 240 66 320M182 206Q240 240 234 320" fill="none" stroke="var(--tono-claro)" stroke-width="22" stroke-linecap="round"/><path d="M118 206Q60 240 66 320M182 206Q240 240 234 320" fill="none" stroke="#08060b" stroke-width="17" stroke-linecap="round"/><path class="sil" d="M112 192Q150 180 188 192L178 286L216 606Q150 590 84 606L122 286Z"/><ellipse class="sil" cx="150" cy="126" rx="30" ry="40"/><path class="det" d="M122 290Q150 302 178 290M112 380Q150 396 190 380M104 450L118 466L132 450L146 466L160 450L174 466L190 450M96 530Q150 548 204 530"/>
+ <g fill="var(--tono-claro)"><circle cx="186" cy="98" r="8"/><circle cx="198" cy="108" r="8"/><circle cx="184" cy="112" r="8"/></g><g class="rostro"><path class="ojo" d="M128 122Q138 112 146 124Q136 128 128 122ZM172 122Q162 112 154 124Q164 128 172 122Z"/></g></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="255,111,176" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:10%;--y:14%;--xm:68%;--ym:4%;--espejo:1" data-id="telesa" aria-label="Examinar una fotografía"><img src="assets/img/obj-fotografia.webp" alt="" style="--giro:16deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="telesa" data-nombre="Telesā">???</h1>
+  <p class="entrada-ficha">Una mujer espíritu, hermosa y temible, que no tolera la falta de respeto.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Una fotografía de grupo. En el borde hay una mujer que nadie recuerda haber invitado. Ahora está delante de ti.">Hay una fotografía entre las flores. Alúmbrala y examínala.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>Samoa. Se la relaciona con las teine sā, mujeres espíritu ligadas a lugares concretos.</p>
+
+  <h2>Historia</h2>
+  <p>Los relatos familiares advierten de no presumir ni llevar el cabello suelto de noche en sus lugares, porque puede enfermar a quien la ofende.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Aparece como una mujer de gran belleza.</li>
+    <li>Puede causar enfermedad o posesión.</li>
+    <li>Protege el lugar al que pertenece.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>No se la combate: se la evita con respeto. A veces se acude a un sanador tradicional.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Young, L. W. (2011). Telesā: The Covenant Keeper [novela].</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-oceania.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-06.html" data-sala="moo" data-nombre="Mo’o" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

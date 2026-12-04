@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#6fa4ff;--tono-claro:#6fa4ff">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">América</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-bell.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Figura encapuchada que señala">
+    <svg viewBox="0 0 300 620"><path class="sil" d="M214 226L268 188L294 194L272 208L226 254Z"/><path class="sil" d="M150 40C110 44 96 90 96 130C80 170 66 260 60 360C52 470 44 560 26 608Q60 590 88 608Q120 590 150 610Q180 590 212 608Q240 590 274 608C256 560 248 470 240 360C234 260 220 170 204 130C204 90 190 44 150 40Z"/>
+ <path class="det" d="M110 180Q150 206 190 180M120 220C108 340 100 470 84 580M150 226V590M180 220C192 340 200 470 216 580"/><ellipse cx="150" cy="112" rx="30" ry="40" fill="#000"/>
+ <g class="rostro"><path d="M132 96Q120 110 130 118Q142 116 144 106ZM168 96Q180 110 170 118Q158 116 156 106Z" class="ojo"/><path d="M134 134Q150 146 166 134" class="det" style="stroke-opacity:1"/></g></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="111,164,255" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:3%;--y:6%;--xm:62%;--ym:12%;--espejo:1" data-id="bell" aria-label="Examinar un diario"><img src="assets/img/obj-diario.webp" alt="" style="--giro:12deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="bell" data-nombre="La Bruja de Bell">???</h1>
+  <p class="entrada-ficha">Una presencia sin cuerpo que golpeaba paredes, conocía secretos y hablaba con una familia entera.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Un diario con las noches de la familia Bell. La última página está en blanco, pero alguien acaba de leerla contigo.">Hay un diario sobre la mesa. Alúmbralo y examínalo.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>Adams, Tennessee, Estados Unidos. Los sucesos se sitúan entre 1817 y 1821.</p>
+
+  <h2>Historia</h2>
+  <p>La familia Bell dijo oír ruidos, golpes y después una voz. La presencia se ensañó con John Bell y con su hija Betsy. John murió en 1820, y la leyenda atribuye su muerte a la bruja.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Habla y conversa sin mostrarse.</li>
+    <li>Golpea, pellizca y arranca las mantas.</li>
+    <li>Conoce asuntos privados de los visitantes.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>La leyenda no cuenta una derrota: se marchó por decisión propia y prometió volver.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Ingram, M. V. (1894). An Authenticated History of the Famous Bell Witch.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-america.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-03.html" data-sala="llorona" data-nombre="La Llorona" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

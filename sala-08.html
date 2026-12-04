@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#38dcff;--tono-claro:#38dcff">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">África</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-mamiwata.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Una sirena que sostiene un espejo">
+    <svg viewBox="0 0 300 620"><path class="sil" d="M150 74C92 74 94 150 84 220C74 284 92 310 108 320L122 190H178L192 320C208 310 226 284 216 220C206 150 208 74 150 74Z"/><path d="M120 206Q66 250 92 320M180 206Q244 224 232 148" fill="none" stroke="var(--tono-claro)" stroke-width="20" stroke-linecap="round"/><path d="M120 206Q66 250 92 320M180 206Q244 224 232 148" fill="none" stroke="#08060b" stroke-width="15" stroke-linecap="round"/><path class="sil" d="M118 192Q150 182 182 192L176 260L186 336C206 410 212 470 174 522C188 558 224 576 270 566C240 606 190 608 162 574C134 608 70 606 36 570C80 578 122 560 138 522C96 470 96 410 114 336L124 260Z"/><ellipse class="sil" cx="150" cy="132" rx="29" ry="38"/>
+ <path class="det" d="M114 340Q150 358 186 340M118 372Q134 390 150 372Q166 390 190 372M112 410Q130 428 150 410Q170 428 198 410M112 448Q132 466 152 448Q172 466 196 448M124 486Q142 504 158 486Q170 500 184 486M60 574Q110 586 140 548M250 572Q200 580 172 546"/><ellipse class="sil" cx="236" cy="110" rx="20" ry="28"/><ellipse cx="236" cy="110" rx="12" ry="19" fill="var(--tono-claro)" fill-opacity=".35"/>
+ <g class="rostro"><path d="M30 420C70 380 90 350 130 330C200 300 220 260 170 226C130 206 90 200 70 170" fill="none" stroke="var(--tono-claro)" stroke-width="17" stroke-linecap="round"/><path d="M30 420C70 380 90 350 130 330C200 300 220 260 170 226C130 206 90 200 70 170" fill="none" stroke="#08060b" stroke-width="12" stroke-linecap="round"/><path class="ojo" d="M136 126Q144 118 148 128Q142 132 136 126ZM164 126Q156 118 152 128Q158 132 164 126Z"/><circle class="ojo" cx="70" cy="168" r="4"/></g></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="56,220,255" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:45%;--y:13%;--xm:4%;--ym:8%;--espejo:-1" data-id="mamiwata" aria-label="Examinar un espejo"><img src="assets/img/obj-espejo.webp" alt="" style="--giro:-28deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="mamiwata" data-nombre="Mami Wata">???</h1>
+  <p class="entrada-ficha">Espíritu de las aguas, venerado y temido. Ofrece belleza y fortuna, pero pide lealtad.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Un espejo. En el reflejo, el agua te llega a la cintura, y una serpiente se enrosca despacio.">Hay un espejo junto a las velas. Alúmbralo y examínalo.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>África occidental y central, y su diáspora en América.</p>
+
+  <h2>Historia</h2>
+  <p>Se la representa como sirena o como mujer con una serpiente. Su imagen actual mezcla creencias africanas con estampas llegadas de Europa y la India.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Concede riqueza, belleza y sanación.</li>
+    <li>Atrae a las personas hacia el agua.</li>
+    <li>Puede castigar a quien rompe su promesa.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>Para muchas personas es una divinidad viva, no un monstruo. Se la honra con altares y ofrendas.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Drewal, H. J. (2008). Mami Wata: Arts for Water Spirits in Africa and Its Diasporas.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-africa.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-02.html" data-sala="popobawa" data-nombre="Popobawa" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

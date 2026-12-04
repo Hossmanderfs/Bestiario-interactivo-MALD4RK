@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — ???</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/camara.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="dark-scene sala" style="--tono:#56c8ff;--tono-claro:#56c8ff">
+<div id="brand">MALD4RK · Bestiario</div>
+<div id="progress-dot">Asia</div>
+<a class="abrir-mochila" href="mochila.html" aria-label="Abrir la mochila"><img src="assets/ui-mochila.svg" alt=""><span>0</span></a>
+
+<div class="camara-escena">
+  <svg class="escena-svg" viewBox="0 0 1280 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><image href="assets/sala-godzilla.svg" width="1280" height="720"/></svg>
+  <div class="luz-sala"></div>
+  <div class="criatura neon" role="img" aria-label="Una silueta en la oscuridad" data-alt="Silueta de un reptil gigantesco con placas en el lomo">
+    <svg viewBox="0 0 460 620"><defs><linearGradient id="rayo" x1="1" x2="0"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="var(--tono-claro)" stop-opacity=".9"/><stop offset="1" stop-color="var(--tono-claro)" stop-opacity="0"/></linearGradient></defs><g class="rostro"><path d="M76 166L-150 250L-150 120Z" fill="url(#rayo)"/></g><path class="sil" d="M70 150L60 128L110 100Q150 84 176 104L186 66L204 112L232 84L232 138L268 118L260 172L302 162L286 214L326 220L308 264L346 280L328 322Q360 400 372 450Q390 530 450 592Q400 600 340 560L346 606H244L250 540Q232 520 214 540L212 606H112L122 540Q100 460 116 380Q104 330 112 300L76 316L60 300L72 292L56 282L74 276Q96 270 118 250Q134 214 130 184L80 172Z"/>
+ <path class="det" d="M82 158L128 164M140 290Q190 300 220 280M134 340Q190 356 236 330M130 396Q190 416 250 388M130 450Q190 474 258 446M258 470Q300 500 296 556"/><circle class="ojo" cx="122" cy="122" r="5"/></svg>
+  </div>
+  <canvas class="atmosfera" data-humo="86,200,255" aria-hidden="true"></canvas>
+  <button class="hallazgo objeto" type="button" style="--x:42%;--y:5%;--xm:10%;--ym:10%;--espejo:-1" data-id="godzilla" aria-label="Examinar un periódico"><img src="assets/img/obj-periodico.webp" alt="" style="--giro:-10deg"></button>
+</div>
+
+<main class="ficha">
+  <h1 data-sala="godzilla" data-nombre="Godzilla">???</h1>
+  <p class="entrada-ficha">No viene del folclore antiguo, sino del cine. Es el miedo nuclear con forma de monstruo.</p>
+
+  <h2 class="pista">Evidencia</h2>
+  <p class="pista" id="textoHallazgo" role="status" data-hallado="Un periódico anuncia barcos desaparecidos en el mar. El agua de la taza ha empezado a temblar.">Hay un periódico viejo en el suelo. Alúmbralo y examínalo.</p>
+  <p class="pista aviso">Su nombre y su historia aparecerán cuando encuentres la evidencia.</p>
+
+  <h2>Origen</h2>
+  <p>Japón. Apareció en la película Gojira, dirigida por Ishirō Honda y producida por Toho en 1954.</p>
+
+  <h2>Historia</h2>
+  <p>Las pruebas de bombas de hidrógeno despiertan a una criatura prehistórica que arrasa Tokio. La película se estrenó nueve años después de Hiroshima y Nagasaki.</p>
+
+  <h2>Habilidades</h2>
+  <ul>
+    <li>Lanza un aliento atómico.</li>
+    <li>Resiste las armas convencionales.</li>
+    <li>Vive en el mar y camina sobre ciudades.</li>
+  </ul>
+
+  <h2>Debilidades</h2>
+  <p>En la película de 1954 lo destruye el Destructor de Oxígeno, un arma que su inventor se niega a repetir.</p>
+
+  <h2>Obra de referencia</h2>
+  <p>Honda, I. (director). (1954). Gojira [película]. Toho.</p>
+
+  <div class="room-actions">
+    <a class="btn placa secundaria chica" href="pasillo-asia.html">Volver al pasillo</a>
+    <a class="btn placa chica" href="sala-01.html" data-sala="kitsune" data-nombre="Kitsune" data-oculto="La otra habitación">La otra habitación</a>
+  </div>
+</main>
+
+<div id="flashlight"></div>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script src="js/atmosfera.js"></script>
+<script src="js/camara.js"></script>
+</body>
+</html>

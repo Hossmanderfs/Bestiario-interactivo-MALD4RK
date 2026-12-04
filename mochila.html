@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MALD4RK — La mochila</title>
+<link rel="icon" href="assets/sello-calavera.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Grenze+Gotisch:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/atmosfera.css">
+<link rel="stylesheet" href="css/mansion.css">
+</head>
+<body class="mochila">
+<div id="brand">MALD4RK · Bestiario</div>
+
+<main class="inv">
+  <h1 class="titulo-gotico">Mochila</h1>
+  <div class="bolsa">
+    <svg viewBox="0 0 860 520" preserveAspectRatio="none" aria-hidden="true">
+      <defs><filter id="cuero" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="3" seed="6" result="r"/><feDiffuseLighting in="r" surfaceScale="1.5" diffuseConstant="1.2" lighting-color="#fff" result="l"><feDistantLight azimuth="230" elevation="55"/></feDiffuseLighting><feComposite in="SourceGraphic" in2="l" operator="arithmetic" k1="1.1"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+      <path d="M352 22Q352 -30 430 -30Q508 -30 508 22" fill="none" stroke="#4c3324" stroke-width="19"/>
+      <g filter="url(#cuero)"><path d="M40 60Q40 14 92 14H768Q820 14 820 60L850 452Q852 512 792 512H68Q8 512 10 452Z" fill="#54392a"/><path d="M72 92Q72 62 104 62H756Q788 62 788 92L812 432Q814 474 768 474H92Q46 474 48 432Z" fill="#241a1c"/></g>
+      <path d="M54 96L29 440Q26 492 74 493H786Q834 492 831 440L806 96" fill="none" stroke="#c9a56c" stroke-opacity=".75" stroke-width="2.5" stroke-dasharray="11 8"/>
+      <path d="M60 36H800" stroke="#c9a56c" stroke-opacity=".75" stroke-width="2.5" stroke-dasharray="11 8"/>
+      <path d="M170 10H214V74H170ZM646 10H690V74H646Z" fill="#6b4831"/><path d="M164 28H220V58H164ZM640 28H696V58H640Z" fill="none" stroke="#d8b676" stroke-width="6"/>
+    </svg>
+    <div class="tapa" aria-hidden="true">
+      <svg viewBox="0 0 860 520" preserveAspectRatio="none">
+        <path d="M40 60Q40 14 92 14H768Q820 14 820 60L848 440Q850 500 792 500H68Q10 500 12 440Z" fill="#5d4030" filter="url(#cuero)"/>
+        <path d="M60 70L32 436Q30 482 76 482H784Q830 482 828 436L800 70" fill="none" stroke="#c9a56c" stroke-opacity=".75" stroke-width="2.5" stroke-dasharray="11 8"/>
+        <g class="correa"><path d="M170 14H214V380H170Z" fill="#6b4831"/><path d="M160 300H224V350H160Z" fill="none" stroke="#d8b676" stroke-width="8"/></g>
+        <g class="correa"><path d="M646 14H690V380H646Z" fill="#6b4831"/><path d="M636 300H700V350H636Z" fill="none" stroke="#d8b676" stroke-width="8"/></g>
+      </svg>
+      <img src="assets/sello-calavera.svg" alt="">
+    </div>
+    <ul class="ranuras">
+      <li><button type="button" class="ranura" data-panel="perfil" data-detalle="Tu tarjeta de identificación: nombre y avance." aria-haspopup="dialog"><img src="assets/ui-carnet.svg" alt=""><span>Perfil</span></button></li>
+      <li><button type="button" class="ranura" data-panel="media" data-detalle="Las evidencias y las entradas del bestiario." aria-haspopup="dialog"><img src="assets/ui-media.svg" alt=""><span>Media</span></button></li>
+      <li><button type="button" class="ranura" data-panel="sobre" data-detalle="Qué es este lugar." aria-haspopup="dialog"><img src="assets/ui-llave.svg" alt=""><span>Sobre Maldark</span></button></li>
+      <li><button type="button" class="ranura" data-panel="informacion" data-detalle="Cómo explorar el castillo." aria-haspopup="dialog"><img src="assets/ui-piedra.svg" alt=""><span>Información</span></button></li>
+      <li><button type="button" class="ranura" data-panel="redes" data-detalle="Redes y obras de referencia." aria-haspopup="dialog"><img src="assets/ui-carpeta.svg" alt=""><span>Redes y anexos</span></button></li>
+    </ul>
+    <p class="detalle" aria-hidden="true">Elige un objeto</p>
+  </div>
+  <a class="btn placa" id="cerrarMochila" href="vestibulo.html">Cerrar la mochila</a>
+</main>
+
+<dialog class="panel" id="perfil" aria-labelledby="t-perfil">
+  <div class="barra"><button type="button" class="placa chica cerrar">Volver</button></div>
+  <div class="cuerpo">
+    <h2 id="t-perfil">Perfil</h2>
+    <div class="carnet">
+      <img src="assets/avatar-gato.svg" alt="Un gato con sombrero de copa y monóculo">
+      <div>
+        <label>Nombre del visitante<input id="nombre" type="text" maxlength="30" autocomplete="off"></label>
+        <p><span id="cuantas">0</span> de 10 evidencias<progress id="avance" max="10" value="0" aria-label="Evidencias halladas"></progress></p>
+        <p id="rango" role="status"></p>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="panel" id="media" aria-labelledby="t-media">
+  <div class="barra"><button type="button" class="placa chica cerrar">Volver</button></div>
+  <div class="cuerpo">
+    <h2 id="t-media">Media</h2>
+    <p>Cada evidencia revela una entrada del bestiario. Pulsa una desconocida para recibir una pista de su pasillo.</p>
+    <ul class="evidencias">
+      <li data-id="bell"><img src="assets/img/obj-diario.webp" alt=""><a href="sala-07.html" hidden>La Bruja de Bell</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo del continente donde el Misisipi llega al mar."></p></li>
+      <li data-id="llorona"><img src="assets/img/obj-pergamino.webp" alt=""><a href="sala-03.html" hidden>La Llorona</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo de las tierras que los europeos llamaron Nuevo Mundo."></p></li>
+      <li data-id="godzilla"><img src="assets/img/obj-periodico.webp" alt=""><a href="sala-10.html" hidden>Godzilla</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo del continente más grande del mundo."></p></li>
+      <li data-id="kitsune"><img src="assets/img/obj-mascara.webp" alt=""><a href="sala-01.html" hidden>Kitsune</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo de los arrozales y los faroles de papel."></p></li>
+      <li data-id="moo"><img src="assets/img/obj-escultura.webp" alt=""><a href="sala-06.html" hidden>Mo’o</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo de las islas que el océano separa y une."></p></li>
+      <li data-id="telesa"><img src="assets/img/obj-fotografia.webp" alt=""><a href="sala-09.html" hidden>Telesā</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo donde se navegaba leyendo las estrellas, de isla en isla."></p></li>
+      <li data-id="popobawa"><img src="assets/img/obj-cinta.webp" alt=""><a href="sala-02.html" hidden>Popobawa</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo donde la sabana termina en el océano Índico."></p></li>
+      <li data-id="mamiwata"><img src="assets/img/obj-espejo.webp" alt=""><a href="sala-08.html" hidden>Mami Wata</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo por donde corren el Nilo, el Congo y el Níger."></p></li>
+      <li data-id="frankenstein"><img src="assets/img/obj-libro.webp" alt=""><a href="sala-04.html" hidden>El monstruo de Frankenstein</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo de los Alpes nevados y las viejas universidades."></p></li>
+      <li data-id="medusa"><img src="assets/img/obj-inscripcion.webp" alt=""><a href="sala-05.html" hidden>Medusa</a><button type="button" class="desconocida" aria-expanded="false" aria-label="Criatura desconocida: pedir una pista">???</button><p class="pista-pasillo" role="status" data-pista="Busca el pasillo donde nació el teatro, junto al mar Egeo."></p></li>
+    </ul>
+  </div>
+</dialog>
+
+<dialog class="panel" id="sobre" aria-labelledby="t-sobre">
+  <div class="barra"><button type="button" class="placa chica cerrar">Volver</button></div>
+  <div class="cuerpo">
+    <h2 id="t-sobre">Sobre Maldark</h2>
+    <p>Maldark es un bestiario interactivo. Reúne diez figuras de cinco continentes: unas vienen de la tradición oral, otras de la literatura o del cine, y algunas siguen siendo objeto de veneración.</p>
+  </div>
+</dialog>
+
+<dialog class="panel" id="informacion" aria-labelledby="t-informacion">
+  <div class="barra"><button type="button" class="placa chica cerrar">Volver</button></div>
+  <div class="cuerpo">
+    <h2 id="t-informacion">Información</h2>
+    <ul>
+      <li>Mueve el ratón o desliza el dedo para dirigir la linterna. Con teclado, usa la tecla Tab.</li>
+      <li>Elige un continente en el vestíbulo y una habitación en el pasillo.</li>
+      <li>Busca el objeto de cada sala y examínalo para guardar la evidencia.</li>
+      <li>Tu nombre y tu avance se guardan solo en este navegador.</li>
+    </ul>
+    <p><button class="placa secundaria chica" id="reiniciar">Borrar mi avance</button></p>
+  </div>
+</dialog>
+
+<dialog class="panel" id="redes" aria-labelledby="t-redes">
+  <div class="barra"><button type="button" class="placa chica cerrar">Volver</button></div>
+  <div class="cuerpo">
+    <h2 id="t-redes">Redes y anexos</h2>
+    <ul class="redes-sociales" aria-label="Redes sociales">
+      <li><a href="https://www.youtube.com/@mald4rk" target="_blank" rel="noopener noreferrer" aria-label="YouTube: Mald4rk (se abre en una pestaña nueva)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+        <span>YouTube · Mald4rk</span>
+      </a></li>
+      <li><a href="https://www.instagram.com/bakedbear_productions/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: Baked Bear Productions (se abre en una pestaña nueva)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="punto" cx="17.5" cy="6.8" r="1"/></svg>
+        <span>Instagram · Baked Bear Productions</span>
+      </a></li>
+      <li><a href="https://www.instagram.com/mald4rk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: Mald4rk (se abre en una pestaña nueva)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="punto" cx="17.5" cy="6.8" r="1"/></svg>
+        <span>Instagram · Mald4rk</span>
+      </a></li>
+    </ul>
+    <h3>Obras de referencia</h3>
+    <ul class="fuentes-lista">
+      <li>Ingram, M. V. (1894). An Authenticated History of the Famous Bell Witch.</li>
+      <li>Winick, S. (2021). <a href="https://blogs.loc.gov/folklife/2021/10/la-llorona-roots-branches-and-the-missing-link-from-spain/">La Llorona: Roots, Branches, and the Missing Link from Spain</a>. Library of Congress.</li>
+      <li>Honda, I. (director). (1954). Gojira [película]. Toho.</li>
+      <li>Hearn, L. (1894). Glimpses of Unfamiliar Japan, capítulo “Kitsune”.</li>
+      <li>Brown, M. A. (2022). Ka Po‘e Mo‘o Akua: Hawaiian Reptilian Water Deities.</li>
+      <li>Young, L. W. (2011). Telesā: The Covenant Keeper [novela].</li>
+      <li>Walsh, M. (2009). The Politicisation of Popobawa: Changing Explanations of a Collective Panic in Zanzibar.</li>
+      <li>Drewal, H. J. (2008). Mami Wata: Arts for Water Spirits in Africa and Its Diasporas.</li>
+      <li>Shelley, M. (1818). Frankenstein; or, The Modern Prometheus.</li>
+      <li>Ovidio. Metamorfosis, libro IV.</li>
+    </ul>
+  </div>
+</dialog>
+
+<script src="js/script.js"></script>
+<script src="js/progreso.js"></script>
+<script src="js/sonido.js"></script>
+<script src="js/transicion.js"></script>
+<script>
+  var quieto = window.matchMedia('(prefers-reduced-motion: reduce)');
+  // la apertura completa se ve una vez por visita; después es más rápida
+  try{
+    if(!sessionStorage.getItem('maldark-mochila')) document.body.classList.add('primera');
+    sessionStorage.setItem('maldark-mochila', '1');
+  }catch(e){}
+
+  // el panel nace de su ranura y vuelve a ella
+  function desdeRanura(p){
+    var r = document.querySelector('[data-panel="' + p.id + '"]').getBoundingClientRect(), d = p.getBoundingClientRect();
+    return 'translate(' + (r.left + r.width/2 - d.left - d.width/2) + 'px,' + (r.top + r.height/2 - d.top - d.height/2) + 'px) scale(' + Math.max(.14, r.width / d.width) + ')';
+  }
+  function abrir(p){
+    if(p.open) return;
+    p.classList.remove('cerrando');
+    p.showModal();
+    if(p.id === 'media') destacarNuevas();
+    if(!quieto.matches) p.animate([{transform:desdeRanura(p), opacity:.15}, {opacity:1, offset:.45}, {transform:'none', opacity:1}], {duration:300, easing:'cubic-bezier(.16,1,.3,1)'});
+  }
+  function cerrar(p){
+    if(!p.open || p.classList.contains('cerrando')) return;
+    if(quieto.matches){ p.close(); return; }
+    p.classList.add('cerrando');
+    var a = p.animate([{transform:'none', opacity:1}, {transform:desdeRanura(p), opacity:0}], {duration:180, easing:'cubic-bezier(.5,0,.8,.4)', fill:'forwards'});
+    a.onfinish = function(){ p.close(); a.cancel(); p.classList.remove('cerrando'); };
+  }
+  // las evidencias conseguidas desde la última vez brillan al abrir Media
+  function destacarNuevas(){
+    var vistas = [];
+    try{ vistas = JSON.parse(localStorage.getItem('maldark-vistas')) || []; }catch(e){}
+    document.querySelectorAll('.evidencias .hallada').forEach(function(li){ li.classList.toggle('nueva', vistas.indexOf(li.dataset.id) < 0); });
+    try{ localStorage.setItem('maldark-vistas', JSON.stringify(Maldark.leer().halladas)); }catch(e){}
+  }
+  // al cerrar la mochila baja la tapa y se vuelve a la sala
+  document.getElementById('cerrarMochila').addEventListener('click', function(e){
+    if(quieto.matches || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var destino = this.getAttribute('href');
+    document.body.classList.remove('primera');
+    document.body.classList.add('cerrando');
+    setTimeout(function(){ Maldark.ir(destino); }, 170);
+  });
+
+  var detalle = document.querySelector('.detalle'), inicial = detalle.textContent;
+  document.querySelectorAll('.ranura').forEach(function(b){
+    function decir(){ detalle.textContent = b.dataset.detalle; }
+    function callar(){ detalle.textContent = inicial; }
+    b.addEventListener('mouseenter', decir); b.addEventListener('focus', decir);
+    b.addEventListener('mouseleave', callar); b.addEventListener('blur', callar);
+    b.addEventListener('click', function(){ abrir(document.getElementById(b.dataset.panel)); });
+  });
+  document.querySelectorAll('dialog.panel').forEach(function(p){
+    p.querySelector('.cerrar').addEventListener('click', function(){ cerrar(p); });
+    p.addEventListener('cancel', function(e){ e.preventDefault(); cerrar(p); });      // tecla Esc
+    p.addEventListener('click', function(e){ if(e.target === p) cerrar(p); });   // clic fuera del panel
+  });
+  // mochila.html#media abre ese objeto directamente
+  function abrirPedido(){
+    var p = location.hash && document.getElementById(location.hash.slice(1));
+    if(!p || !p.showModal || p.open) return;
+    var otro = document.querySelector('dialog[open]');
+    if(otro) otro.close();
+    abrir(p);
+  }
+  abrirPedido();
+  window.addEventListener('hashchange', abrirPedido);
+  // cerrar devuelve a la página desde la que se abrió
+  try{
+    var origen = sessionStorage.getItem('maldark-origen');
+    if(/^[\w-]+\.html$/.test(origen || '')) document.getElementById('cerrarMochila').href = origen;
+  }catch(e){}
+
+  var d = Maldark.leer(), campo = document.getElementById('nombre');
+  campo.value = d.nombre;
+  campo.addEventListener('input', function(){ Maldark.nombrar(campo.value); });
+  function ver(){
+    var h = Maldark.leer().halladas;
+    document.getElementById('avance').value = h.length;
+    document.getElementById('cuantas').textContent = h.length;
+    document.getElementById('rango').textContent = h.length >= 10 ? 'Expediente completo. El castillo ya conoce tu nombre.' : h.length ? 'Tu expediente está abierto.' : 'Aún no has encontrado ninguna evidencia.';
+    document.querySelectorAll('.evidencias li').forEach(function(li){
+      var hallada = h.indexOf(li.dataset.id) >= 0, boton = li.querySelector('.desconocida');
+      li.classList.toggle('hallada', hallada);
+      li.querySelector('a').hidden = !hallada;
+      boton.hidden = hallada;
+      boton.setAttribute('aria-expanded', 'false');
+      li.querySelector('.pista-pasillo').textContent = '';
+    });
+  }
+  ver();
+  document.querySelectorAll('.desconocida').forEach(function(b){
+    b.addEventListener('click', function(){
+      var p = b.parentNode.querySelector('.pista-pasillo'), abrir = !p.textContent;
+      p.textContent = abrir ? p.dataset.pista : '';
+      b.setAttribute('aria-expanded', abrir);
+    });
+  });
+  window.addEventListener('pageshow', function(e){ if(e.persisted) ver(); });
+  document.getElementById('reiniciar').addEventListener('click', function(){
+    if(confirm('¿Borrar tu nombre y las evidencias guardadas en este navegador?')){ Maldark.reiniciar(); campo.value = ''; ver(); }
+  });
+</script>
+</body>
+</html>
